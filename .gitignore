@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.streamlit/
+.env
+chroma_db/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+test_embed.py
